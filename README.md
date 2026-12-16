@@ -47,3 +47,5 @@ The project follows a layered architecture to separate UI, business models, and 
 ### Default Login Credentials
 * **Username:** `admin`
 * **Password:** `password123`
+
+this was a solo effort 
