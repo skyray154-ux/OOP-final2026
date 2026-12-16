@@ -1,0 +1,9 @@
+C:\Users\skyra\Downloads\PersonalBudgetTracker\obj\Debug\PersonalBudgetTracker.csproj.AssemblyReference.cache
+C:\Users\skyra\Downloads\PersonalBudgetTracker\obj\Debug\PersonalBudgetTracker.Properties.Resources.resources
+C:\Users\skyra\Downloads\PersonalBudgetTracker\obj\Debug\PersonalBudgetTracker.csproj.GenerateResource.cache
+C:\Users\skyra\Downloads\PersonalBudgetTracker\obj\Debug\PersonalBudgetTracker.csproj.CoreCompileInputs.cache
+C:\Users\skyra\Downloads\PersonalBudgetTracker\bin\Debug\PersonalBudgetTracker.exe.config
+C:\Users\skyra\Downloads\PersonalBudgetTracker\bin\Debug\PersonalBudgetTracker.exe
+C:\Users\skyra\Downloads\PersonalBudgetTracker\bin\Debug\PersonalBudgetTracker.pdb
+C:\Users\skyra\Downloads\PersonalBudgetTracker\obj\Debug\PersonalBudgetTracker.exe
+C:\Users\skyra\Downloads\PersonalBudgetTracker\obj\Debug\PersonalBudgetTracker.pdb
